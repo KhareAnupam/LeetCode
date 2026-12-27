@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/KhareAnupam/LeetCode/tree/master/0649-dota2-senate) |
 | [0696-count-binary-substrings](https://github.com/KhareAnupam/LeetCode/tree/master/0696-count-binary-substrings) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/KhareAnupam/LeetCode/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/KhareAnupam/LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 ## Stack
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/KhareAnupam/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1073-number-of-enclaves](https://github.com/KhareAnupam/LeetCode/tree/master/1073-number-of-enclaves) |
 | [1171-shortest-path-in-binary-matrix](https://github.com/KhareAnupam/LeetCode/tree/master/1171-shortest-path-in-binary-matrix) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/KhareAnupam/LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1753-path-with-minimum-effort](https://github.com/KhareAnupam/LeetCode/tree/master/1753-path-with-minimum-effort) |
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/KhareAnupam/LeetCode/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [3227-find-missing-and-repeated-values](https://github.com/KhareAnupam/LeetCode/tree/master/3227-find-missing-and-repeated-values) |
