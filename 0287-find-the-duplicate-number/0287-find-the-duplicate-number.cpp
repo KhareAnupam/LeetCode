@@ -1,18 +1,16 @@
 class Solution {
 public:
     int findDuplicate(vector<int>& nums) {
-        int slow = nums[0];
-        int fast = nums[0];
-        int n=nums.size();
-        do{
-            slow = nums[slow];
-            fast = nums[nums[fast]];
-        }while(slow!=fast);
-        fast = nums[0];
-        while(slow!=fast){
-            slow = nums[slow];
-            fast =  nums[fast];
+        int n = nums.size();
+        int i=0;
+        //cyclic sort
+        while(i<n){
+            // if(i==n-1) return nums[n-1];
+            int correctIdx = nums[i]-1;
+            if(i==correctIdx) i++;
+            else if(nums[correctIdx]==nums[i]) return nums[i];
+            else swap(nums[i], nums[correctIdx]);
         }
-        return slow;
+        return nums[n-1];
     }
 };
