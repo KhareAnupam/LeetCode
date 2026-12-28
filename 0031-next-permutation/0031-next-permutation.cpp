@@ -1,6 +1,9 @@
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
+        // ONE LINE ANSWER BELOW
+        // next_permutation(nums.begin(),nums.end());
+        /////////
         int n=nums.size();
         int x=-1;
         for(int i=n-1;i>0;i--){
@@ -30,7 +33,6 @@ public:
                 int temp = nums[i];
                 nums[i]=nums[prev];
                 nums[prev] = temp;
-                // swap(nums[i],nums[prev]);
                 break;
             }
         }
