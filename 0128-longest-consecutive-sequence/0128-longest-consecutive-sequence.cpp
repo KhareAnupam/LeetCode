@@ -17,8 +17,8 @@ public:
                     int newEl = cur+1;
                     if(st.find(newEl)!=st.end()){
                         len++;
-                        cur++;
-                        mxLen = max(mxLen,len);
+                        cur=newEl;
+                        // mxLen = max(mxLen,len);
                     }
                     else{
                         mxLen = max(mxLen,len);
